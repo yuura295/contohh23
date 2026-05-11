@@ -32,6 +32,7 @@ body {
 }
 
 .hero {
+    margin-top: -20rem;
     position: relative;
     min-height: 125vh;
     
@@ -129,7 +130,7 @@ body {
 }
 
 .info {
-    margin-top: 30rem;
+    margin-top: 18rem;
     background-image: var(--background);
     background-position: center;
     background-size: cover;
@@ -295,6 +296,10 @@ body {
     font-size: 1.8rem;
   }
 
+
+  .gallery {
+    margin-top: -40rem;
+  }
 
 
 
